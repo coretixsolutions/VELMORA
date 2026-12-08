@@ -20,6 +20,9 @@
 
 # misc
 .DS_Store
+
+# agent skills (not part of the app; keep Tailwind scanner out)
+.agents/
 *.pem
 
 # debug

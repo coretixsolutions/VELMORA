@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@source not "../../.agents";
+
+:root {
+  --background: #f6f2ea;
+  --foreground: #242521;
+  --surface: #ffffff;
+  --surface-2: #efe9dd;
+  --border: #d8d0c2;
+  --muted: #6b6a63;
+  --accent: #183d32;
+  --accent-foreground: #f6f2ea;
+  --accent-2: #a77b4d;
+  --accent-3: #b86e51;
+  --sage: #aab9a3;
+  --radius: 14px;
+  --shadow: 0 10px 40px -20px rgba(24, 61, 50, 0.25);
+}
+
+[data-theme="forest"] {
+  --background: #183d32;
+  --foreground: #f6f2ea;
+  --surface: #1f4a3d;
+  --surface-2: #15332a;
+  --border: #2f6b58;
+  --muted: #b9c9bf;
+  --accent: #f6f2ea;
+  --accent-foreground: #183d32;
+  --accent-2: #a77b4d;
+  --accent-3: #b86e51;
+  --sage: #aab9a3;
+  --shadow: 0 10px 40px -20px rgba(0, 0, 0, 0.6);
+}
+
+[data-theme="stone"] {
+  --background: #e6ded0;
+  --foreground: #2a2520;
+  --surface: #f2ece1;
+  --surface-2: #ddd2bf;
+  --border: #c9bda6;
+  --muted: #6f6557;
+  --accent: #b86e51;
+  --accent-foreground: #fffaf3;
+  --accent-2: #a77b4d;
+  --accent-3: #183d32;
+  --sage: #aab9a3;
+  --shadow: 0 10px 40px -20px rgba(40, 30, 20, 0.25);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent-2); color: #fff; }
+
+a { color: inherit; text-decoration: none; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+img { max-width: 100%; display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
