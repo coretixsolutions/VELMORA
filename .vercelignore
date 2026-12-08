@@ -1,4 +1,6 @@
-node_modules
+.agents
 .next
-.git
-@*
+node_modules
+docs/screenshots
+*.log
+_hashcheck.txt
